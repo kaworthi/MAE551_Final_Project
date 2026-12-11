@@ -40,6 +40,7 @@ using synthetically generated robot positioning data.
 - MATLAB
 - Deep Learning Toolbox
 - Optimization Toolbox
+- Statistics and Machine Learning Toolbox
 
 ## Reproducing the Results
 
